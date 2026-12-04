@@ -37,8 +37,8 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@clack/prompts": "1.8.1",
-    "@types/node": "24.19.2",
+    "@clack/prompts": "1.9.0",
+    "@types/node": "22.20.7",
     "esbuild": "0.28.2",
     "typescript": "5.9.3"
   }
